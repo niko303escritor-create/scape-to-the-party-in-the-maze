@@ -1,0 +1,6 @@
+{
+  "name": "Escape del Payaso 3D",
+  "description": "Un espeluznante videojuego 3D en primera persona en el que debes huir de un payaso terrorífico dentro de un laberinto oscuro. ¡Encuentra el mapa, las llaves de globo y escapa!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
